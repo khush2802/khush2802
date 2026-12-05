@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="487" viewBox="0 0 600 487" role="img" aria-labelledby="t d">
-<title id="t">khush2802: 192 GitHub contributions, 5 Dec 2025 – 4 Dec 2026</title>
-<desc id="d">Isometric contribution calendar. 58 active days out of 365.</desc>
-<rect x="0.5" y="0.5" width="599" height="486" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="489" viewBox="0 0 600 489" role="img" aria-labelledby="t d">
+<title id="t">khush2802: 194 GitHub contributions, 6 Dec 2025 – 5 Dec 2026</title>
+<desc id="d">Isometric contribution calendar. 60 active days out of 365.</desc>
+<rect x="0.5" y="0.5" width="599" height="488" rx="14" fill="#ffffff" stroke="#d0d7de"/>
 <text x="26.0" y="48.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#59636e" letter-spacing="2.4">CONTRIBUTION LANDSCAPE</text>
-<text x="26.0" y="78.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#8c959f">5 Dec 2025 – 4 Dec 2026</text>
-<text x="26.0" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="52" fill="#1a7f37" font-weight="650">192</text>
+<text x="26.0" y="78.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" fill="#8c959f">6 Dec 2025 – 5 Dec 2026</text>
+<text x="26.0" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="52" fill="#1a7f37" font-weight="650">194</text>
 <text x="26.0" y="176.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#59636e" letter-spacing="1.2">CONTRIBUTIONS</text>
-<text x="208.7" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="52" fill="#1f2328" font-weight="650">58</text>
+<text x="208.7" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="52" fill="#1f2328" font-weight="650">60</text>
 <text x="208.7" y="176.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#59636e" letter-spacing="1.2">ACTIVE DAYS</text>
 <text x="391.3" y="146.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="52" fill="#1f2328" font-weight="650">41</text>
 <text x="391.3" y="176.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#59636e" letter-spacing="1.2">PUBLIC REPOS</text>
@@ -20,7 +20,6 @@
 <polygon points="70.6,244.3 78.6,246.3 78.6,245.0 70.6,243.0" fill="#b7b9bb"/><polygon points="83.6,239.8 78.6,246.3 78.6,245.0 83.6,238.5" fill="#8d8e90"/><polygon points="75.6,236.5 83.6,238.5 78.6,245.0 70.6,243.0" fill="#ebedf0"/>
 <polygon points="86.1,238.9 94.1,240.9 94.1,239.6 86.1,237.6" fill="#b7b9bb"/><polygon points="99.2,234.4 94.1,240.9 94.1,239.6 99.2,233.1" fill="#8d8e90"/><polygon points="91.2,231.1 99.2,233.1 94.1,239.6 86.1,237.6" fill="#ebedf0"/>
 <polygon points="101.7,233.5 109.7,235.5 109.7,234.3 101.7,232.3" fill="#b7b9bb"/><polygon points="114.8,229.0 109.7,235.5 109.7,234.3 114.8,227.8" fill="#8d8e90"/><polygon points="106.8,225.8 114.8,227.8 109.7,234.3 101.7,232.3" fill="#ebedf0"/>
-<polygon points="33.3,262.8 41.3,264.7 41.3,263.5 33.3,261.5" fill="#b7b9bb"/><polygon points="46.4,258.2 41.3,264.7 41.3,263.5 46.4,257.0" fill="#8d8e90"/><polygon points="38.4,255.0 46.4,257.0 41.3,263.5 33.3,261.5" fill="#ebedf0"/>
 <polygon points="48.9,257.4 56.9,259.4 56.9,258.1 48.9,256.1" fill="#b7b9bb"/><polygon points="62.0,252.9 56.9,259.4 56.9,258.1 62.0,251.6" fill="#8d8e90"/><polygon points="54.0,249.6 62.0,251.6 56.9,258.1 48.9,256.1" fill="#ebedf0"/>
 <polygon points="64.5,252.0 72.5,254.0 72.5,252.7 64.5,250.7" fill="#b7b9bb"/><polygon points="77.6,247.5 72.5,254.0 72.5,252.7 77.6,246.2" fill="#8d8e90"/><polygon points="69.6,244.2 77.6,246.2 72.5,252.7 64.5,250.7" fill="#ebedf0"/>
 <polygon points="80.1,246.6 88.1,248.6 88.1,247.4 80.1,245.4" fill="#b7b9bb"/><polygon points="93.2,242.1 88.1,248.6 88.1,247.4 93.2,240.9" fill="#8d8e90"/><polygon points="85.2,238.9 93.2,240.9 88.1,247.4 80.1,245.4" fill="#ebedf0"/>
@@ -374,7 +373,8 @@
 <polygon points="519.9,384.1 527.9,386.1 527.9,384.8 519.9,382.8" fill="#b7b9bb"/><polygon points="532.9,379.6 527.9,386.1 527.9,384.8 532.9,378.3" fill="#8d8e90"/><polygon points="524.9,376.3 532.9,378.3 527.9,384.8 519.9,382.8" fill="#ebedf0"/>
 <polygon points="535.5,378.7 543.5,380.7 543.5,362.4 535.5,360.4" fill="#32994d"/><polygon points="548.5,374.2 543.5,380.7 543.5,362.4 548.5,355.9" fill="#26763b"/><polygon points="540.5,353.9 548.5,355.9 543.5,362.4 535.5,360.4" fill="#40c463"/>
 <polygon points="513.8,391.8 521.8,393.8 521.8,377.3 513.8,375.3" fill="#79b683"/><polygon points="526.9,387.3 521.8,393.8 521.8,377.3 526.9,370.8" fill="#5d8c65"/><polygon points="518.9,368.8 526.9,370.8 521.8,377.3 513.8,375.3" fill="#9be9a8"/>
-<polygon points="529.4,386.4 537.4,388.4 537.4,387.2 529.4,385.2" fill="#b7b9bb"/><polygon points="542.5,381.9 537.4,388.4 537.4,387.2 542.5,380.7" fill="#8d8e90"/><polygon points="534.5,378.7 542.5,380.7 537.4,387.2 529.4,385.2" fill="#ebedf0"/>
-<text x="26.0" y="441.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#59636e">most active: Wednesday</text>
-<text x="26.0" y="467.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8c959f">updated 2026-12-04 · GitHub GraphQL API</text>
+<polygon points="529.4,386.4 537.4,388.4 537.4,383.4 529.4,381.4" fill="#79b683"/><polygon points="542.5,381.9 537.4,388.4 537.4,383.4 542.5,376.9" fill="#5d8c65"/><polygon points="534.5,374.9 542.5,376.9 537.4,383.4 529.4,381.4" fill="#9be9a8"/>
+<polygon points="523.3,394.2 531.3,396.2 531.3,391.1 523.3,389.1" fill="#79b683"/><polygon points="536.4,389.7 531.3,396.2 531.3,391.1 536.4,384.6" fill="#5d8c65"/><polygon points="528.4,382.6 536.4,384.6 531.3,391.1 523.3,389.1" fill="#9be9a8"/>
+<text x="26.0" y="443.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#59636e">most active: Wednesday</text>
+<text x="26.0" y="469.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8c959f">updated 2026-12-05 · GitHub GraphQL API</text>
 </svg>

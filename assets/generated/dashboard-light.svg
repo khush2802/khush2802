@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="513" viewBox="0 0 1000 513" role="img" aria-labelledby="t d">
-<title id="t">khush2802: 192 GitHub contributions, 5 Dec 2025 – 4 Dec 2026</title>
-<desc id="d">Isometric contribution calendar. 58 active days out of 365. Busiest day 2026-12-02 (16); most active weekday Wednesday. Public repositories: 41. Source: GitHub GraphQL API.</desc>
-<rect x="0.5" y="0.5" width="999" height="512" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="516" viewBox="0 0 1000 516" role="img" aria-labelledby="t d">
+<title id="t">khush2802: 194 GitHub contributions, 6 Dec 2025 – 5 Dec 2026</title>
+<desc id="d">Isometric contribution calendar. 60 active days out of 365. Busiest day 2026-12-02 (16); most active weekday Wednesday. Public repositories: 41. Source: GitHub GraphQL API.</desc>
+<rect x="0.5" y="0.5" width="999" height="515" rx="14" fill="#ffffff" stroke="#d0d7de"/>
 <text x="36.0" y="52.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#59636e" letter-spacing="2.4">CONTRIBUTION LANDSCAPE</text>
-<text x="36.0" y="79.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#8c959f">5 Dec 2025 – 4 Dec 2026 · last 365 days</text>
+<text x="36.0" y="79.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#8c959f">6 Dec 2025 – 5 Dec 2026 · last 365 days</text>
 <text x="964.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#1f2328" font-weight="650" text-anchor="end">41</text>
 <text x="964.0" y="86.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59636e" text-anchor="end" letter-spacing="1.5">PUBLIC REPOS</text>
-<text x="806.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#1f2328" font-weight="650" text-anchor="end">58</text>
+<text x="806.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#1f2328" font-weight="650" text-anchor="end">60</text>
 <text x="806.0" y="86.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59636e" text-anchor="end" letter-spacing="1.5">ACTIVE DAYS</text>
-<text x="648.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#1a7f37" font-weight="650" text-anchor="end">192</text>
+<text x="648.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#1a7f37" font-weight="650" text-anchor="end">194</text>
 <text x="648.0" y="86.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59636e" text-anchor="end" letter-spacing="1.5">CONTRIBUTIONS</text>
 <polygon points="142.3,143.5 154.9,146.7 154.9,138.7 142.3,135.5" fill="#79b683"/><polygon points="162.9,136.4 154.9,146.7 154.9,138.7 162.9,128.4" fill="#5d8c65"/><polygon points="150.3,125.3 162.9,128.4 154.9,138.7 142.3,135.5" fill="#9be9a8"/>
 <polygon points="132.8,155.7 145.4,158.9 145.4,156.9 132.8,153.7" fill="#b7b9bb"/><polygon points="153.4,148.6 145.4,158.9 145.4,156.9 153.4,146.6" fill="#8d8e90"/><polygon points="140.8,143.5 153.4,146.6 145.4,156.9 132.8,153.7" fill="#ebedf0"/>
@@ -20,7 +20,6 @@
 <polygon points="138.3,171.7 150.9,174.9 150.9,172.9 138.3,169.7" fill="#b7b9bb"/><polygon points="158.9,164.6 150.9,174.9 150.9,172.9 158.9,162.6" fill="#8d8e90"/><polygon points="146.3,159.5 158.9,162.6 150.9,172.9 138.3,169.7" fill="#ebedf0"/>
 <polygon points="162.9,163.2 175.5,166.4 175.5,164.4 162.9,161.2" fill="#b7b9bb"/><polygon points="183.5,156.1 175.5,166.4 175.5,164.4 183.5,154.1" fill="#8d8e90"/><polygon points="170.9,151.0 183.5,154.1 175.5,164.4 162.9,161.2" fill="#ebedf0"/>
 <polygon points="187.4,154.8 200.1,157.9 200.1,155.9 187.4,152.8" fill="#b7b9bb"/><polygon points="208.1,147.7 200.1,157.9 200.1,155.9 208.1,145.7" fill="#8d8e90"/><polygon points="195.5,142.5 208.1,145.7 200.1,155.9 187.4,152.8" fill="#ebedf0"/>
-<polygon points="79.6,200.9 92.2,204.0 92.2,202.0 79.6,198.9" fill="#b7b9bb"/><polygon points="100.2,193.8 92.2,204.0 92.2,202.0 100.2,191.8" fill="#8d8e90"/><polygon points="87.6,188.6 100.2,191.8 92.2,202.0 79.6,198.9" fill="#ebedf0"/>
 <polygon points="104.2,192.4 116.8,195.5 116.8,193.5 104.2,190.4" fill="#b7b9bb"/><polygon points="124.8,185.3 116.8,195.5 116.8,193.5 124.8,183.3" fill="#8d8e90"/><polygon points="112.2,180.1 124.8,183.3 116.8,193.5 104.2,190.4" fill="#ebedf0"/>
 <polygon points="128.7,183.9 141.4,187.1 141.4,185.1 128.7,181.9" fill="#b7b9bb"/><polygon points="149.4,176.8 141.4,187.1 141.4,185.1 149.4,174.8" fill="#8d8e90"/><polygon points="136.7,171.7 149.4,174.8 141.4,185.1 128.7,181.9" fill="#ebedf0"/>
 <polygon points="153.3,175.5 165.9,178.6 165.9,176.6 153.3,173.5" fill="#b7b9bb"/><polygon points="173.9,168.4 165.9,178.6 165.9,176.6 173.9,166.4" fill="#8d8e90"/><polygon points="161.3,163.2 173.9,166.4 165.9,176.6 153.3,173.5" fill="#ebedf0"/>
@@ -374,7 +373,8 @@
 <polygon points="846.6,392.1 859.2,395.2 859.2,393.2 846.6,390.1" fill="#b7b9bb"/><polygon points="867.2,385.0 859.2,395.2 859.2,393.2 867.2,383.0" fill="#8d8e90"/><polygon points="854.6,379.8 867.2,383.0 859.2,393.2 846.6,390.1" fill="#ebedf0"/>
 <polygon points="871.2,383.6 883.8,386.8 883.8,357.9 871.2,354.7" fill="#32994d"/><polygon points="891.8,376.5 883.8,386.8 883.8,357.9 891.8,347.6" fill="#26763b"/><polygon points="879.2,344.5 891.8,347.6 883.8,357.9 871.2,354.7" fill="#40c463"/>
 <polygon points="837.1,404.3 849.7,407.5 849.7,381.5 837.1,378.3" fill="#79b683"/><polygon points="857.7,397.2 849.7,407.5 849.7,381.5 857.7,371.2" fill="#5d8c65"/><polygon points="845.1,368.1 857.7,371.2 849.7,381.5 837.1,378.3" fill="#9be9a8"/>
-<polygon points="861.6,395.8 874.2,399.0 874.2,397.0 861.6,393.8" fill="#b7b9bb"/><polygon points="882.3,388.7 874.2,399.0 874.2,397.0 882.3,386.7" fill="#8d8e90"/><polygon points="869.6,383.6 882.3,386.7 874.2,397.0 861.6,393.8" fill="#ebedf0"/>
+<polygon points="861.6,395.8 874.2,399.0 874.2,391.0 861.6,387.8" fill="#79b683"/><polygon points="882.3,388.7 874.2,399.0 874.2,391.0 882.3,380.7" fill="#5d8c65"/><polygon points="869.6,377.6 882.3,380.7 874.2,391.0 861.6,387.8" fill="#9be9a8"/>
+<polygon points="852.1,408.1 864.7,411.2 864.7,403.2 852.1,400.1" fill="#79b683"/><polygon points="872.7,401.0 864.7,411.2 864.7,403.2 872.7,393.0" fill="#5d8c65"/><polygon points="860.1,389.8 872.7,393.0 864.7,403.2 852.1,400.1" fill="#9be9a8"/>
 <text x="125.2" y="244.1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">Jan</text>
 <text x="200.4" y="262.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">Feb</text>
 <text x="260.6" y="277.8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">Mar</text>
@@ -386,30 +386,30 @@
 <text x="651.6" y="375.3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">Sep</text>
 <text x="711.8" y="390.3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">Oct</text>
 <text x="787.0" y="409.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">Nov</text>
-<text x="38.0" y="403.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59636e" letter-spacing="1.5">BY WEEKDAY</text>
-<rect x="38.0" y="446.6" width="16" height="26.4" rx="2" fill="#40c463"/>
-<text x="46.0" y="491.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">S</text>
-<rect x="61.0" y="456.0" width="16" height="17.0" rx="2" fill="#40c463"/>
-<text x="69.0" y="491.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">M</text>
-<rect x="84.0" y="428.7" width="16" height="44.3" rx="2" fill="#40c463"/>
-<text x="92.0" y="491.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">T</text>
-<rect x="107.0" y="423.0" width="16" height="50.0" rx="2" fill="#1a7f37"/>
-<text x="115.0" y="491.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">W</text>
-<rect x="130.0" y="457.9" width="16" height="15.1" rx="2" fill="#40c463"/>
-<text x="138.0" y="491.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">T</text>
-<rect x="153.0" y="460.7" width="16" height="12.3" rx="2" fill="#40c463"/>
-<text x="161.0" y="491.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">F</text>
-<rect x="176.0" y="457.0" width="16" height="16.0" rx="2" fill="#40c463"/>
-<text x="184.0" y="491.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">S</text>
-<text x="209.0" y="453.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f">most active</text>
-<text x="209.0" y="473.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600">Wednesday</text>
-<text x="964.0" y="491.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="end">updated 2026-12-04 · GitHub GraphQL API</text>
-<text x="838.0" y="465.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="end">less</text>
-<rect x="846.0" y="455.0" width="12" height="12" rx="2" fill="#ebedf0"/>
-<rect x="862.0" y="455.0" width="12" height="12" rx="2" fill="#9be9a8"/>
-<rect x="878.0" y="455.0" width="12" height="12" rx="2" fill="#40c463"/>
-<rect x="894.0" y="455.0" width="12" height="12" rx="2" fill="#30a14e"/>
-<rect x="910.0" y="455.0" width="12" height="12" rx="2" fill="#216e39"/>
-<text x="930.0" y="465.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f">more</text>
-<text x="794.0" y="465.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="end">height = log(count) ·</text>
+<text x="38.0" y="406.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#59636e" letter-spacing="1.5">BY WEEKDAY</text>
+<rect x="38.0" y="449.6" width="16" height="26.4" rx="2" fill="#40c463"/>
+<text x="46.0" y="494.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">S</text>
+<rect x="61.0" y="459.0" width="16" height="17.0" rx="2" fill="#40c463"/>
+<text x="69.0" y="494.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">M</text>
+<rect x="84.0" y="431.7" width="16" height="44.3" rx="2" fill="#40c463"/>
+<text x="92.0" y="494.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">T</text>
+<rect x="107.0" y="426.0" width="16" height="50.0" rx="2" fill="#1a7f37"/>
+<text x="115.0" y="494.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">W</text>
+<rect x="130.0" y="460.9" width="16" height="15.1" rx="2" fill="#40c463"/>
+<text x="138.0" y="494.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">T</text>
+<rect x="153.0" y="462.8" width="16" height="13.2" rx="2" fill="#40c463"/>
+<text x="161.0" y="494.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">F</text>
+<rect x="176.0" y="459.0" width="16" height="17.0" rx="2" fill="#40c463"/>
+<text x="184.0" y="494.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="middle">S</text>
+<text x="209.0" y="456.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f">most active</text>
+<text x="209.0" y="476.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600">Wednesday</text>
+<text x="964.0" y="494.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="end">updated 2026-12-05 · GitHub GraphQL API</text>
+<text x="838.0" y="468.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="end">less</text>
+<rect x="846.0" y="458.0" width="12" height="12" rx="2" fill="#ebedf0"/>
+<rect x="862.0" y="458.0" width="12" height="12" rx="2" fill="#9be9a8"/>
+<rect x="878.0" y="458.0" width="12" height="12" rx="2" fill="#40c463"/>
+<rect x="894.0" y="458.0" width="12" height="12" rx="2" fill="#30a14e"/>
+<rect x="910.0" y="458.0" width="12" height="12" rx="2" fill="#216e39"/>
+<text x="930.0" y="468.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f">more</text>
+<text x="794.0" y="468.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8c959f" text-anchor="end">height = log(count) ·</text>
 </svg>
