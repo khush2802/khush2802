@@ -1,38 +1,33 @@
 {
  "login": "khush2802",
  "source": "GitHub GraphQL API",
- "source_detail": "https://api.github.com/graphql: user.contributionsCollection(from: 2025-12-15T00:00:00Z, to: 2026-12-14T23:59:59Z).contributionCalendar and user.repositories(privacy: PUBLIC, ownerAffiliations: OWNER).totalCount",
- "fetched_at": "2026-12-14T14:53:21+00:00",
+ "source_detail": "https://api.github.com/graphql: user.contributionsCollection(from: 2025-12-16T00:00:00Z, to: 2026-12-15T23:59:59Z).contributionCalendar and user.repositories(privacy: PUBLIC, ownerAffiliations: OWNER).totalCount",
+ "fetched_at": "2026-12-15T19:51:00+00:00",
  "window": {
-  "start": "2025-12-15",
-  "end": "2026-12-14",
+  "start": "2025-12-16",
+  "end": "2026-12-15",
   "days": 365
  },
  "totals": {
-  "contributions": 255,
-  "active_days": 68,
-  "longest_streak_days": 15,
-  "public_repositories": 43
+  "contributions": 240,
+  "active_days": 62,
+  "longest_streak_days": 16,
+  "public_repositories": 37
  },
  "weekday_totals": {
-  "Sunday": 43,
+  "Sunday": 36,
   "Monday": 30,
-  "Tuesday": 51,
-  "Wednesday": 61,
-  "Thursday": 24,
-  "Friday": 23,
-  "Saturday": 23
+  "Tuesday": 59,
+  "Wednesday": 60,
+  "Thursday": 21,
+  "Friday": 20,
+  "Saturday": 14
  },
  "busiest_day": {
   "date": "2026-12-02",
   "count": 16
  },
  "days": [
-  [
-   "2025-12-15",
-   0,
-   0
-  ],
   [
    "2025-12-16",
    0,
@@ -1270,13 +1265,13 @@
   ],
   [
    "2026-08-20",
-   1,
-   1
+   0,
+   0
   ],
   [
    "2026-08-21",
-   3,
-   1
+   0,
+   0
   ],
   [
    "2026-08-22",
@@ -1315,13 +1310,13 @@
   ],
   [
    "2026-08-29",
-   7,
-   2
+   0,
+   0
   ],
   [
    "2026-08-30",
-   4,
-   1
+   0,
+   0
   ],
   [
    "2026-08-31",
@@ -1350,8 +1345,8 @@
   ],
   [
    "2026-09-05",
-   2,
-   1
+   0,
+   0
   ],
   [
    "2026-09-06",
@@ -1530,8 +1525,8 @@
   ],
   [
    "2026-10-11",
-   13,
-   4
+   10,
+   3
   ],
   [
    "2026-10-12",
@@ -1545,13 +1540,13 @@
   ],
   [
    "2026-10-14",
-   1,
-   1
+   0,
+   0
   ],
   [
    "2026-10-15",
-   2,
-   1
+   0,
+   0
   ],
   [
    "2026-10-16",
@@ -1575,7 +1570,7 @@
   ],
   [
    "2026-10-20",
-   4,
+   3,
    1
   ],
   [
@@ -1852,6 +1847,11 @@
    "2026-12-14",
    7,
    2
+  ],
+  [
+   "2026-12-15",
+   9,
+   3
   ]
  ]
 }

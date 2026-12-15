@@ -1,16 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="507" viewBox="0 0 1000 507" role="img" aria-labelledby="t d">
-<title id="t">khush2802: 255 GitHub contributions, 15 Dec 2025 – 14 Dec 2026</title>
-<desc id="d">Isometric contribution calendar. 68 active days out of 365. Busiest day 2026-12-02 (16); most active weekday Wednesday. Public repositories: 43. Source: GitHub GraphQL API.</desc>
+<title id="t">khush2802: 240 GitHub contributions, 16 Dec 2025 – 15 Dec 2026</title>
+<desc id="d">Isometric contribution calendar. 62 active days out of 365. Busiest day 2026-12-02 (16); most active weekday Wednesday. Public repositories: 37. Source: GitHub GraphQL API.</desc>
 <rect x="0.5" y="0.5" width="999" height="506" rx="14" fill="#0b0f14" stroke="#1f2630"/>
 <text x="36.0" y="52.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e" letter-spacing="2.4">CONTRIBUTION LANDSCAPE</text>
-<text x="36.0" y="79.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#5b6470">15 Dec 2025 – 14 Dec 2026 · last 365 days</text>
-<text x="964.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#e6edf3" font-weight="650" text-anchor="end">43</text>
+<text x="36.0" y="79.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#5b6470">16 Dec 2025 – 15 Dec 2026 · last 365 days</text>
+<text x="964.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#e6edf3" font-weight="650" text-anchor="end">37</text>
 <text x="964.0" y="86.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" text-anchor="end" letter-spacing="1.5">PUBLIC REPOS</text>
-<text x="806.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#e6edf3" font-weight="650" text-anchor="end">68</text>
+<text x="806.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#e6edf3" font-weight="650" text-anchor="end">62</text>
 <text x="806.0" y="86.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" text-anchor="end" letter-spacing="1.5">ACTIVE DAYS</text>
-<text x="648.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#3fd364" font-weight="650" text-anchor="end">255</text>
+<text x="648.0" y="62.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="36" fill="#3fd364" font-weight="650" text-anchor="end">240</text>
 <text x="648.0" y="86.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" text-anchor="end" letter-spacing="1.5">CONTRIBUTIONS</text>
-<polygon points="117.7,146.0 130.4,149.1 130.4,147.1 117.7,144.0" fill="#11151b"/><polygon points="138.4,138.9 130.4,149.1 130.4,147.1 138.4,136.9" fill="#0d1014"/><polygon points="125.8,133.8 138.4,136.9 130.4,147.1 117.7,144.0" fill="#161b22"/>
 <polygon points="142.3,137.5 154.9,140.7 154.9,138.7 142.3,135.5" fill="#11151b"/><polygon points="162.9,130.4 154.9,140.7 154.9,138.7 162.9,128.4" fill="#0d1014"/><polygon points="150.3,125.3 162.9,128.4 154.9,138.7 142.3,135.5" fill="#161b22"/>
 <polygon points="108.2,158.2 120.8,161.4 120.8,159.4 108.2,156.2" fill="#11151b"/><polygon points="128.8,151.1 120.8,161.4 120.8,159.4 128.8,149.1" fill="#0d1014"/><polygon points="116.2,146.0 128.8,149.1 120.8,159.4 108.2,156.2" fill="#161b22"/>
 <polygon points="132.8,149.7 145.4,152.9 145.4,150.9 132.8,147.7" fill="#11151b"/><polygon points="153.4,142.6 145.4,152.9 145.4,150.9 153.4,140.6" fill="#0d1014"/><polygon points="140.8,137.5 153.4,140.6 145.4,150.9 132.8,147.7" fill="#161b22"/>
@@ -253,7 +252,7 @@
 <polygon points="610.0,297.9 622.6,301.1 622.6,299.1 610.0,295.9" fill="#11151b"/><polygon points="630.6,290.8 622.6,301.1 622.6,299.1 630.6,288.8" fill="#0d1014"/><polygon points="618.0,285.7 630.6,288.8 622.6,299.1 610.0,295.9" fill="#161b22"/>
 <polygon points="634.6,289.5 647.2,292.6 647.2,259.3 634.6,256.2" fill="#005527"/><polygon points="655.2,282.4 647.2,292.6 647.2,259.3 655.2,249.1" fill="#00411e"/><polygon points="642.6,245.9 655.2,249.1 647.2,259.3 634.6,256.2" fill="#006d32"/>
 <polygon points="659.2,281.0 671.8,284.1 671.8,276.1 659.2,273.0" fill="#0b3520"/><polygon points="679.8,273.9 671.8,284.1 671.8,276.1 679.8,265.9" fill="#082919"/><polygon points="667.2,262.7 679.8,265.9 671.8,276.1 659.2,273.0" fill="#0e4429"/>
-<polygon points="683.8,272.5 696.4,275.7 696.4,249.7 683.8,246.5" fill="#0b3520"/><polygon points="704.4,265.4 696.4,275.7 696.4,249.7 704.4,239.4" fill="#082919"/><polygon points="691.8,236.3 704.4,239.4 696.4,249.7 683.8,246.5" fill="#0e4429"/>
+<polygon points="683.8,272.5 696.4,275.7 696.4,273.7 683.8,270.5" fill="#11151b"/><polygon points="704.4,265.4 696.4,275.7 696.4,273.7 704.4,263.4" fill="#0d1014"/><polygon points="691.8,260.3 704.4,263.4 696.4,273.7 683.8,270.5" fill="#161b22"/>
 <polygon points="551.3,327.1 563.9,330.2 563.9,328.2 551.3,325.1" fill="#11151b"/><polygon points="571.9,320.0 563.9,330.2 563.9,328.2 571.9,318.0" fill="#0d1014"/><polygon points="559.3,314.8 571.9,318.0 563.9,328.2 551.3,325.1" fill="#161b22"/>
 <polygon points="575.9,318.6 588.5,321.7 588.5,319.7 575.9,316.6" fill="#11151b"/><polygon points="596.5,311.5 588.5,321.7 588.5,319.7 596.5,309.5" fill="#0d1014"/><polygon points="583.9,306.4 596.5,309.5 588.5,319.7 575.9,316.6" fill="#161b22"/>
 <polygon points="600.5,310.1 613.1,313.3 613.1,311.3 600.5,308.1" fill="#11151b"/><polygon points="621.1,303.0 613.1,313.3 613.1,311.3 621.1,301.0" fill="#0d1014"/><polygon points="608.5,297.9 621.1,301.0 613.1,311.3 600.5,308.1" fill="#161b22"/>
@@ -263,13 +262,13 @@
 <polygon points="698.8,276.3 711.4,279.4 711.4,277.4 698.8,274.3" fill="#11151b"/><polygon points="719.4,269.2 711.4,279.4 711.4,277.4 719.4,267.2" fill="#0d1014"/><polygon points="706.8,264.0 719.4,267.2 711.4,277.4 698.8,274.3" fill="#161b22"/>
 <polygon points="566.3,330.8 579.0,334.0 579.0,332.0 566.3,328.8" fill="#11151b"/><polygon points="587.0,323.7 579.0,334.0 579.0,332.0 587.0,321.7" fill="#0d1014"/><polygon points="574.3,318.6 587.0,321.7 579.0,332.0 566.3,328.8" fill="#161b22"/>
 <polygon points="590.9,322.3 603.5,325.5 603.5,323.5 590.9,320.3" fill="#11151b"/><polygon points="611.5,315.2 603.5,325.5 603.5,323.5 611.5,313.2" fill="#0d1014"/><polygon points="598.9,310.1 611.5,313.2 603.5,323.5 590.9,320.3" fill="#161b22"/>
-<polygon points="615.5,313.9 628.1,317.0 628.1,309.0 615.5,305.9" fill="#0b3520"/><polygon points="636.1,306.8 628.1,317.0 628.1,309.0 636.1,298.8" fill="#082919"/><polygon points="623.5,295.6 636.1,298.8 628.1,309.0 615.5,305.9" fill="#0e4429"/>
+<polygon points="615.5,313.9 628.1,317.0 628.1,315.0 615.5,311.9" fill="#11151b"/><polygon points="636.1,306.8 628.1,317.0 628.1,315.0 636.1,304.8" fill="#0d1014"/><polygon points="623.5,301.6 636.1,304.8 628.1,315.0 615.5,311.9" fill="#161b22"/>
 <polygon points="640.1,305.4 652.7,308.6 652.7,306.6 640.1,303.4" fill="#11151b"/><polygon points="660.7,298.3 652.7,308.6 652.7,306.6 660.7,296.3" fill="#0d1014"/><polygon points="648.1,293.2 660.7,296.3 652.7,306.6 640.1,303.4" fill="#161b22"/>
 <polygon points="664.7,297.0 677.3,300.1 677.3,292.1 664.7,289.0" fill="#0b3520"/><polygon points="685.3,289.9 677.3,300.1 677.3,292.1 685.3,281.9" fill="#082919"/><polygon points="672.7,278.7 685.3,281.9 677.3,292.1 664.7,289.0" fill="#0e4429"/>
 <polygon points="689.3,288.5 701.9,291.6 701.9,289.6 689.3,286.5" fill="#11151b"/><polygon points="709.9,281.4 701.9,291.6 701.9,289.6 709.9,279.4" fill="#0d1014"/><polygon points="697.3,276.2 709.9,279.4 701.9,289.6 689.3,286.5" fill="#161b22"/>
 <polygon points="713.8,280.0 726.4,283.2 726.4,260.9 713.8,257.8" fill="#0b3520"/><polygon points="734.5,272.9 726.4,283.2 726.4,260.9 734.5,250.7" fill="#082919"/><polygon points="721.8,247.5 734.5,250.7 726.4,260.9 713.8,257.8" fill="#0e4429"/>
 <polygon points="581.4,334.6 594.0,337.7 594.0,335.7 581.4,332.6" fill="#11151b"/><polygon points="602.0,327.5 594.0,337.7 594.0,335.7 602.0,325.5" fill="#0d1014"/><polygon points="589.4,322.3 602.0,325.5 594.0,335.7 581.4,332.6" fill="#161b22"/>
-<polygon points="606.0,326.1 618.6,329.2 618.6,307.0 606.0,303.8" fill="#0b3520"/><polygon points="626.6,319.0 618.6,329.2 618.6,307.0 626.6,296.7" fill="#082919"/><polygon points="614.0,293.6 626.6,296.7 618.6,307.0 606.0,303.8" fill="#0e4429"/>
+<polygon points="606.0,326.1 618.6,329.2 618.6,327.2 606.0,324.1" fill="#11151b"/><polygon points="626.6,319.0 618.6,329.2 618.6,327.2 626.6,317.0" fill="#0d1014"/><polygon points="614.0,313.9 626.6,317.0 618.6,327.2 606.0,324.1" fill="#161b22"/>
 <polygon points="630.5,317.6 643.2,320.8 643.2,318.8 630.5,315.6" fill="#11151b"/><polygon points="651.2,310.5 643.2,320.8 643.2,318.8 651.2,308.5" fill="#0d1014"/><polygon points="638.5,305.4 651.2,308.5 643.2,318.8 630.5,315.6" fill="#161b22"/>
 <polygon points="655.1,309.2 667.7,312.3 667.7,310.3 655.1,307.2" fill="#11151b"/><polygon points="675.7,302.1 667.7,312.3 667.7,310.3 675.7,300.1" fill="#0d1014"/><polygon points="663.1,296.9 675.7,300.1 667.7,310.3 655.1,307.2" fill="#161b22"/>
 <polygon points="679.7,300.7 692.3,303.8 692.3,301.8 679.7,298.7" fill="#11151b"/><polygon points="700.3,293.6 692.3,303.8 692.3,301.8 700.3,291.6" fill="#0d1014"/><polygon points="687.7,288.5 700.3,291.6 692.3,301.8 679.7,298.7" fill="#161b22"/>
@@ -282,20 +281,20 @@
 <polygon points="694.7,304.5 707.4,307.6 707.4,305.6 694.7,302.5" fill="#11151b"/><polygon points="715.4,297.4 707.4,307.6 707.4,305.6 715.4,295.4" fill="#0d1014"/><polygon points="702.8,292.2 715.4,295.4 707.4,305.6 694.7,302.5" fill="#161b22"/>
 <polygon points="719.3,296.0 731.9,299.1 731.9,297.1 719.3,294.0" fill="#11151b"/><polygon points="739.9,288.9 731.9,299.1 731.9,297.1 739.9,286.9" fill="#0d1014"/><polygon points="727.3,283.7 739.9,286.9 731.9,297.1 719.3,294.0" fill="#161b22"/>
 <polygon points="743.9,287.5 756.5,290.7 756.5,288.7 743.9,285.5" fill="#11151b"/><polygon points="764.5,280.4 756.5,290.7 756.5,288.7 764.5,278.4" fill="#0d1014"/><polygon points="751.9,275.3 764.5,278.4 756.5,288.7 743.9,285.5" fill="#161b22"/>
-<polygon points="611.5,342.1 624.1,345.2 624.1,311.9 611.5,308.8" fill="#005527"/><polygon points="632.1,335.0 624.1,345.2 624.1,311.9 632.1,301.7" fill="#00411e"/><polygon points="619.5,298.5 632.1,301.7 624.1,311.9 611.5,308.8" fill="#006d32"/>
+<polygon points="611.5,342.1 624.1,345.2 624.1,343.2 611.5,340.1" fill="#11151b"/><polygon points="632.1,335.0 624.1,345.2 624.1,343.2 632.1,333.0" fill="#0d1014"/><polygon points="619.5,329.8 632.1,333.0 624.1,343.2 611.5,340.1" fill="#161b22"/>
 <polygon points="636.0,333.6 648.7,336.7 648.7,328.7 636.0,325.6" fill="#0b3520"/><polygon points="656.7,326.5 648.7,336.7 648.7,328.7 656.7,318.5" fill="#082919"/><polygon points="644.0,315.4 656.7,318.5 648.7,328.7 636.0,325.6" fill="#0e4429"/>
 <polygon points="660.6,325.1 673.2,328.3 673.2,302.3 660.6,299.1" fill="#0b3520"/><polygon points="681.2,318.0 673.2,328.3 673.2,302.3 681.2,292.0" fill="#082919"/><polygon points="668.6,288.9 681.2,292.0 673.2,302.3 660.6,299.1" fill="#0e4429"/>
 <polygon points="685.2,316.7 697.8,319.8 697.8,317.8 685.2,314.7" fill="#11151b"/><polygon points="705.8,309.6 697.8,319.8 697.8,317.8 705.8,307.6" fill="#0d1014"/><polygon points="693.2,304.4 705.8,307.6 697.8,317.8 685.2,314.7" fill="#161b22"/>
 <polygon points="709.8,308.2 722.4,311.3 722.4,309.3 709.8,306.2" fill="#11151b"/><polygon points="730.4,301.1 722.4,311.3 722.4,309.3 730.4,299.1" fill="#0d1014"/><polygon points="717.8,296.0 730.4,299.1 722.4,309.3 709.8,306.2" fill="#161b22"/>
 <polygon points="734.4,299.7 747.0,302.9 747.0,300.9 734.4,297.7" fill="#11151b"/><polygon points="755.0,292.6 747.0,302.9 747.0,300.9 755.0,290.6" fill="#0d1014"/><polygon points="742.4,287.5 755.0,290.6 747.0,300.9 734.4,297.7" fill="#161b22"/>
 <polygon points="759.0,291.3 771.6,294.4 771.6,292.4 759.0,289.3" fill="#11151b"/><polygon points="779.6,284.2 771.6,294.4 771.6,292.4 779.6,282.2" fill="#0d1014"/><polygon points="767.0,279.0 779.6,282.2 771.6,292.4 759.0,289.3" fill="#161b22"/>
-<polygon points="626.5,345.8 639.1,349.0 639.1,332.0 626.5,328.8" fill="#0b3520"/><polygon points="647.1,338.7 639.1,349.0 639.1,332.0 647.1,321.7" fill="#082919"/><polygon points="634.5,318.6 647.1,321.7 639.1,332.0 626.5,328.8" fill="#0e4429"/>
+<polygon points="626.5,345.8 639.1,349.0 639.1,347.0 626.5,343.8" fill="#11151b"/><polygon points="647.1,338.7 639.1,349.0 639.1,347.0 647.1,336.7" fill="#0d1014"/><polygon points="634.5,333.6 647.1,336.7 639.1,347.0 626.5,343.8" fill="#161b22"/>
 <polygon points="651.1,337.3 663.7,340.5 663.7,338.5 651.1,335.3" fill="#11151b"/><polygon points="671.7,330.2 663.7,340.5 663.7,338.5 671.7,328.2" fill="#0d1014"/><polygon points="659.1,325.1 671.7,328.2 663.7,338.5 651.1,335.3" fill="#161b22"/>
 <polygon points="675.7,328.9 688.3,332.0 688.3,330.0 675.7,326.9" fill="#11151b"/><polygon points="696.3,321.8 688.3,332.0 688.3,330.0 696.3,319.8" fill="#0d1014"/><polygon points="683.7,316.6 696.3,319.8 688.3,330.0 675.7,326.9" fill="#161b22"/>
 <polygon points="700.2,320.4 712.9,323.6 712.9,321.6 700.2,318.4" fill="#11151b"/><polygon points="720.9,313.3 712.9,323.6 712.9,321.6 720.9,311.3" fill="#0d1014"/><polygon points="708.2,308.2 720.9,311.3 712.9,321.6 700.2,318.4" fill="#161b22"/>
 <polygon points="724.8,312.0 737.4,315.1 737.4,313.1 724.8,310.0" fill="#11151b"/><polygon points="745.4,304.9 737.4,315.1 737.4,313.1 745.4,302.9" fill="#0d1014"/><polygon points="732.8,299.7 745.4,302.9 737.4,313.1 724.8,310.0" fill="#161b22"/>
 <polygon points="749.4,303.5 762.0,306.6 762.0,304.6 749.4,301.5" fill="#11151b"/><polygon points="770.0,296.4 762.0,306.6 762.0,304.6 770.0,294.4" fill="#0d1014"/><polygon points="757.4,291.2 770.0,294.4 762.0,304.6 749.4,301.5" fill="#161b22"/>
-<polygon points="774.0,295.0 786.6,298.2 786.6,256.9 774.0,253.7" fill="#2ca541"/><polygon points="794.6,287.9 786.6,298.2 786.6,256.9 794.6,246.6" fill="#227f32"/><polygon points="782.0,243.5 794.6,246.6 786.6,256.9 774.0,253.7" fill="#39d353"/>
+<polygon points="774.0,295.0 786.6,298.2 786.6,260.3 774.0,257.1" fill="#1e8133"/><polygon points="794.6,287.9 786.6,298.2 786.6,260.3 794.6,250.0" fill="#176427"/><polygon points="782.0,246.9 794.6,250.0 786.6,260.3 774.0,257.1" fill="#26a641"/>
 <polygon points="641.5,349.6 654.2,352.7 654.2,350.7 641.5,347.6" fill="#11151b"/><polygon points="662.2,342.5 654.2,352.7 654.2,350.7 662.2,340.5" fill="#0d1014"/><polygon points="649.5,337.3 662.2,340.5 654.2,350.7 641.5,347.6" fill="#161b22"/>
 <polygon points="666.1,341.1 678.7,344.2 678.7,342.2 666.1,339.1" fill="#11151b"/><polygon points="686.7,334.0 678.7,344.2 678.7,342.2 686.7,332.0" fill="#0d1014"/><polygon points="674.1,328.9 686.7,332.0 678.7,342.2 666.1,339.1" fill="#161b22"/>
 <polygon points="690.7,332.6 703.3,335.8 703.3,333.8 690.7,330.6" fill="#11151b"/><polygon points="711.3,325.5 703.3,335.8 703.3,333.8 711.3,323.5" fill="#0d1014"/><polygon points="698.7,320.4 711.3,323.5 703.3,333.8 690.7,330.6" fill="#161b22"/>
@@ -313,13 +312,13 @@
 <polygon points="671.6,357.1 684.2,360.2 684.2,358.2 671.6,355.1" fill="#11151b"/><polygon points="692.2,350.0 684.2,360.2 684.2,358.2 692.2,348.0" fill="#0d1014"/><polygon points="679.6,344.8 692.2,348.0 684.2,358.2 671.6,355.1" fill="#161b22"/>
 <polygon points="696.2,348.6 708.8,351.7 708.8,349.7 696.2,346.6" fill="#11151b"/><polygon points="716.8,341.5 708.8,351.7 708.8,349.7 716.8,339.5" fill="#0d1014"/><polygon points="704.2,336.3 716.8,339.5 708.8,349.7 696.2,346.6" fill="#161b22"/>
 <polygon points="720.8,340.1 733.4,343.3 733.4,341.3 720.8,338.1" fill="#11151b"/><polygon points="741.4,333.0 733.4,343.3 733.4,341.3 741.4,331.0" fill="#0d1014"/><polygon points="728.8,327.9 741.4,331.0 733.4,341.3 720.8,338.1" fill="#161b22"/>
-<polygon points="745.4,331.7 758.0,334.8 758.0,326.8 745.4,323.7" fill="#0b3520"/><polygon points="766.0,324.6 758.0,334.8 758.0,326.8 766.0,316.6" fill="#082919"/><polygon points="753.4,313.4 766.0,316.6 758.0,326.8 745.4,323.7" fill="#0e4429"/>
-<polygon points="769.9,323.2 782.6,326.3 782.6,300.3 769.9,297.2" fill="#0b3520"/><polygon points="790.6,316.1 782.6,326.3 782.6,300.3 790.6,290.1" fill="#082919"/><polygon points="778.0,287.0 790.6,290.1 782.6,300.3 769.9,297.2" fill="#0e4429"/>
+<polygon points="745.4,331.7 758.0,334.8 758.0,332.8 745.4,329.7" fill="#11151b"/><polygon points="766.0,324.6 758.0,334.8 758.0,332.8 766.0,322.6" fill="#0d1014"/><polygon points="753.4,319.4 766.0,322.6 758.0,332.8 745.4,329.7" fill="#161b22"/>
+<polygon points="769.9,323.2 782.6,326.3 782.6,304.1 769.9,300.9" fill="#0b3520"/><polygon points="790.6,316.1 782.6,326.3 782.6,304.1 790.6,293.8" fill="#082919"/><polygon points="778.0,290.7 790.6,293.8 782.6,304.1 769.9,300.9" fill="#0e4429"/>
 <polygon points="794.5,314.7 807.1,317.9 807.1,315.9 794.5,312.7" fill="#11151b"/><polygon points="815.1,307.6 807.1,317.9 807.1,315.9 815.1,305.6" fill="#0d1014"/><polygon points="802.5,302.5 815.1,305.6 807.1,315.9 794.5,312.7" fill="#161b22"/>
 <polygon points="819.1,306.3 831.7,309.4 831.7,307.4 819.1,304.3" fill="#11151b"/><polygon points="839.7,299.2 831.7,309.4 831.7,307.4 839.7,297.2" fill="#0d1014"/><polygon points="827.1,294.0 839.7,297.2 831.7,307.4 819.1,304.3" fill="#161b22"/>
 <polygon points="686.7,360.8 699.3,364.0 699.3,362.0 686.7,358.8" fill="#11151b"/><polygon points="707.3,353.7 699.3,364.0 699.3,362.0 707.3,351.7" fill="#0d1014"/><polygon points="694.7,348.6 707.3,351.7 699.3,362.0 686.7,358.8" fill="#161b22"/>
 <polygon points="711.2,352.3 723.9,355.5 723.9,353.5 711.2,350.3" fill="#11151b"/><polygon points="731.9,345.2 723.9,355.5 723.9,353.5 731.9,343.2" fill="#0d1014"/><polygon points="719.2,340.1 731.9,343.2 723.9,353.5 711.2,350.3" fill="#161b22"/>
-<polygon points="735.8,343.9 748.4,347.0 748.4,330.0 735.8,326.9" fill="#0b3520"/><polygon points="756.4,336.8 748.4,347.0 748.4,330.0 756.4,319.8" fill="#082919"/><polygon points="743.8,316.6 756.4,319.8 748.4,330.0 735.8,326.9" fill="#0e4429"/>
+<polygon points="735.8,343.9 748.4,347.0 748.4,345.0 735.8,341.9" fill="#11151b"/><polygon points="756.4,336.8 748.4,347.0 748.4,345.0 756.4,334.8" fill="#0d1014"/><polygon points="743.8,331.6 756.4,334.8 748.4,345.0 735.8,341.9" fill="#161b22"/>
 <polygon points="760.4,335.4 773.0,338.6 773.0,336.6 760.4,333.4" fill="#11151b"/><polygon points="781.0,328.3 773.0,338.6 773.0,336.6 781.0,326.3" fill="#0d1014"/><polygon points="768.4,323.2 781.0,326.3 773.0,336.6 760.4,333.4" fill="#161b22"/>
 <polygon points="785.0,327.0 797.6,330.1 797.6,328.1 785.0,325.0" fill="#11151b"/><polygon points="805.6,319.9 797.6,330.1 797.6,328.1 805.6,317.9" fill="#0d1014"/><polygon points="793.0,314.7 805.6,317.9 797.6,328.1 785.0,325.0" fill="#161b22"/>
 <polygon points="809.6,318.5 822.2,321.6 822.2,319.6 809.6,316.5" fill="#11151b"/><polygon points="830.2,311.4 822.2,321.6 822.2,319.6 830.2,309.4" fill="#0d1014"/><polygon points="817.6,306.2 830.2,309.4 822.2,319.6 809.6,316.5" fill="#161b22"/>
@@ -369,6 +368,7 @@
 <polygon points="816.5,378.6 829.1,381.7 829.1,379.7 816.5,376.6" fill="#11151b"/><polygon points="837.1,371.5 829.1,381.7 829.1,379.7 837.1,369.5" fill="#0d1014"/><polygon points="824.5,366.3 837.1,369.5 829.1,379.7 816.5,376.6" fill="#161b22"/>
 <polygon points="841.1,370.1 853.7,373.3 853.7,344.4 841.1,341.2" fill="#005527"/><polygon points="861.7,363.0 853.7,373.3 853.7,344.4 861.7,334.1" fill="#00411e"/><polygon points="849.1,331.0 861.7,334.1 853.7,344.4 841.1,341.2" fill="#006d32"/>
 <polygon points="865.7,361.7 878.3,364.8 878.3,329.8 865.7,326.7" fill="#005527"/><polygon points="886.3,354.6 878.3,364.8 878.3,329.8 886.3,319.6" fill="#00411e"/><polygon points="873.7,316.4 886.3,319.6 878.3,329.8 865.7,326.7" fill="#006d32"/>
+<polygon points="890.3,353.2 902.9,356.3 902.9,319.8 890.3,316.7" fill="#1e8133"/><polygon points="910.9,346.1 902.9,356.3 902.9,319.8 910.9,309.6" fill="#176427"/><polygon points="898.3,306.4 910.9,309.6 902.9,319.8 890.3,316.7" fill="#26a641"/>
 <polygon points="807.0,390.8 819.6,394.0 819.6,368.0 807.0,364.8" fill="#0b3520"/><polygon points="827.6,383.7 819.6,394.0 819.6,368.0 827.6,357.7" fill="#082919"/><polygon points="815.0,354.6 827.6,357.7 819.6,368.0 807.0,364.8" fill="#0e4429"/>
 <polygon points="831.6,382.3 844.2,385.5 844.2,377.5 831.6,374.3" fill="#0b3520"/><polygon points="852.2,375.2 844.2,385.5 844.2,377.5 852.2,367.2" fill="#082919"/><polygon points="839.6,364.1 852.2,367.2 844.2,377.5 831.6,374.3" fill="#0e4429"/>
 <polygon points="856.1,373.9 868.8,377.0 868.8,342.0 856.1,338.9" fill="#005527"/><polygon points="876.8,366.8 868.8,377.0 868.8,342.0 876.8,331.8" fill="#00411e"/><polygon points="864.1,328.6 876.8,331.8 868.8,342.0 856.1,338.9" fill="#006d32"/>
@@ -388,23 +388,23 @@
 <text x="756.9" y="395.6" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">Nov</text>
 <text x="817.1" y="410.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">Dec</text>
 <text x="38.0" y="397.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e" letter-spacing="1.5">BY WEEKDAY</text>
-<rect x="38.0" y="431.8" width="16" height="35.2" rx="2" fill="#006d32"/>
+<rect x="38.0" y="437.0" width="16" height="30.0" rx="2" fill="#006d32"/>
 <text x="46.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">S</text>
-<rect x="61.0" y="442.4" width="16" height="24.6" rx="2" fill="#006d32"/>
+<rect x="61.0" y="442.0" width="16" height="25.0" rx="2" fill="#006d32"/>
 <text x="69.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">M</text>
-<rect x="84.0" y="425.2" width="16" height="41.8" rx="2" fill="#006d32"/>
+<rect x="84.0" y="417.8" width="16" height="49.2" rx="2" fill="#006d32"/>
 <text x="92.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">T</text>
 <rect x="107.0" y="417.0" width="16" height="50.0" rx="2" fill="#3fd364"/>
 <text x="115.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">W</text>
-<rect x="130.0" y="447.3" width="16" height="19.7" rx="2" fill="#006d32"/>
+<rect x="130.0" y="449.5" width="16" height="17.5" rx="2" fill="#006d32"/>
 <text x="138.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">T</text>
-<rect x="153.0" y="448.1" width="16" height="18.9" rx="2" fill="#006d32"/>
+<rect x="153.0" y="450.3" width="16" height="16.7" rx="2" fill="#006d32"/>
 <text x="161.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">F</text>
-<rect x="176.0" y="448.1" width="16" height="18.9" rx="2" fill="#006d32"/>
+<rect x="176.0" y="455.3" width="16" height="11.7" rx="2" fill="#006d32"/>
 <text x="184.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="middle">S</text>
 <text x="209.0" y="447.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470">most active</text>
 <text x="209.0" y="467.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" fill="#e6edf3" font-weight="600">Wednesday</text>
-<text x="964.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="end">updated 2026-12-14 · GitHub GraphQL API</text>
+<text x="964.0" y="485.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="end">updated 2026-12-15 · GitHub GraphQL API</text>
 <text x="838.0" y="459.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5b6470" text-anchor="end">less</text>
 <rect x="846.0" y="449.0" width="12" height="12" rx="2" fill="#161b22"/>
 <rect x="862.0" y="449.0" width="12" height="12" rx="2" fill="#0e4429"/>
