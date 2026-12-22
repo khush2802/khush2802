@@ -1,23 +1,23 @@
 {
  "login": "khush2802",
  "source": "GitHub GraphQL API",
- "source_detail": "https://api.github.com/graphql: user.contributionsCollection(from: 2025-12-22T00:00:00Z, to: 2026-12-21T23:59:59Z).contributionCalendar and user.repositories(privacy: PUBLIC, ownerAffiliations: OWNER).totalCount",
- "fetched_at": "2026-12-21T06:19:00+00:00",
+ "source_detail": "https://api.github.com/graphql: user.contributionsCollection(from: 2025-12-23T00:00:00Z, to: 2026-12-22T23:59:59Z).contributionCalendar and user.repositories(privacy: PUBLIC, ownerAffiliations: OWNER).totalCount",
+ "fetched_at": "2026-12-22T07:01:21+00:00",
  "window": {
-  "start": "2025-12-22",
-  "end": "2026-12-21",
+  "start": "2025-12-23",
+  "end": "2026-12-22",
   "days": 365
  },
  "totals": {
-  "contributions": 254,
-  "active_days": 67,
-  "longest_streak_days": 21,
+  "contributions": 261,
+  "active_days": 69,
+  "longest_streak_days": 23,
   "public_repositories": 37
  },
  "weekday_totals": {
   "Sunday": 41,
-  "Monday": 30,
-  "Tuesday": 59,
+  "Monday": 33,
+  "Tuesday": 63,
   "Wednesday": 61,
   "Thursday": 23,
   "Friday": 22,
@@ -28,11 +28,6 @@
   "count": 16
  },
  "days": [
-  [
-   "2025-12-22",
-   0,
-   0
-  ],
   [
    "2025-12-23",
    0,
@@ -1850,8 +1845,13 @@
   ],
   [
    "2026-12-21",
-   0,
-   0
+   3,
+   1
+  ],
+  [
+   "2026-12-22",
+   4,
+   1
   ]
  ]
 }
